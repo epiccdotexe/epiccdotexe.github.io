@@ -71,7 +71,7 @@ ul {
 	left: calc(100% / 6);
 	width: calc(2 * (100% / 3) - 2em);
 	img {
-		max-height: 200px;
+		max-height: 12vw;
 	}
 }
 
